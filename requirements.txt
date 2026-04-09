@@ -1,0 +1,7 @@
+langchain
+langchain-community
+langchain-openai
+langsmith
+chromadb
+pymupdf
+python-dotenv
